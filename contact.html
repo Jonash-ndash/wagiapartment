@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Wagi Apartments</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">WAGI <span>APARTMENTS</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Rooms &amp; Services</a></li>
+        <li><a href="payments.html">Payments</a></li>
+        <li><a href="contact.html" class="active">Contact Us</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="section-title">
+      <h2>Contact Us</h2>
+      <p>Reach out to view a room, ask about Wi-Fi, or confirm availability.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Management Contacts</h3>
+        <p style="margin-bottom: 0.8rem;">
+          <strong>Agent (Jonah) – WhatsApp / Primary:</strong><br>
+          <a href="tel:+254799374600" style="color: var(--primary); font-weight: 600;">+254 799 374 600</a>
+          (<a href="https://wa.me/254799374600" target="_blank" style="color: var(--success); font-weight: 600;">Chat on WhatsApp</a>)
+        </p>
+        <p style="margin-bottom: 0.8rem;">
+          <strong>Alternative Number (Jonah):</strong><br>
+          <a href="tel:+254746705843" style="color: var(--primary); font-weight: 600;">+254 746 705 843</a>
+        </p>
+        <p style="margin-bottom: 0.8rem;">
+          <strong>Landlady (Mama Jane Gitau):</strong><br>
+          <a href="tel:+254721767790" style="color: var(--primary); font-weight: 600;">+254 721 767 790</a>
+        </p>
+        <p style="margin-bottom: 0.8rem;">
+          <strong>Email:</strong><br>
+          <a href="mailto:info@wagiapartments.com" style="color: var(--primary); font-weight: 600;">info@wagiapartments.com</a>
+        </p>
+        <p>
+          <strong>Location:</strong><br>
+          Juja, between JKUAT Gate A and Gate B (opposite KCB Bank JKUAT Branch, 50m from Juja Market).
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Send a Quick Inquiry</h3>
+        <form id="inquiryForm">
+          <div class="form-group">
+            <label for="studentName">Your Name</label>
+            <input type="text" id="studentName" placeholder="e.g., Alex Kamau" required>
+          </div>
+          <div class="form-group">
+            <label for="inquiryRoom">Room of Interest</label>
+            <select id="inquiryRoom">
+              <option value="Bedsitter (KSh 6,000)">Bedsitter (KSh 6,000)</option>
+              <option value="Single Room (KSh 3,000)">Single Room (KSh 3,000)</option>
+              <option value="Residence Wi-Fi Inquiry">Residence Wi-Fi Inquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="inquiryMsg">Message</label>
+            <textarea id="inquiryMsg" rows="4" placeholder="When would you like to view the room?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Prepare WhatsApp Message</button>
+        </form>
+        <div id="formStatus"></div>
+      </div>
+    </div>
+    <div class="card" style="margin-top: 2rem;">
+      <h3>Find Us on the Map</h3>
+      <p style="color: var(--muted); margin-bottom: 1rem;">
+        Located in Juja, between JKUAT Gate A and Gate B (opposite KCB Bank JKUAT Branch, 50m from Juja Market).
+      </p>
+      <div style="width: 100%; border-radius: 8px; overflow: hidden;">
+        <iframe
+          title="Wagi Apartments Location Map"
+          src="https://maps.google.com/maps?q=KCB%20Bank%20JKUAT%20Branch%20Juja%20Kenya&t=&z=16&ie=UTF8&iwloc=&output=embed"
+          width="100%"
+          height="350"
+          style="border: 0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+      <p style="margin-top: 0.75rem;">
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=KCB+Bank+JKUAT+Branch+Juja+Kenya"
+          target="_blank"
+          rel="noopener"
+          class="btn btn-small">
+          Open in Google Maps
+        </a>
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Wagi Apartments – Juja. Strictly for Students.</p>
+      <p>Agent (Jonah): <a href="tel:0746705843">0746 705 843</a> | Landlady (Mama Jane Gitau): <a href="tel:0721767790">0721 767 790</a></p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

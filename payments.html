@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payments | Wagi Apartments</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">WAGI <span>APARTMENTS</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Rooms &amp; Services</a></li>
+        <li><a href="payments.html" class="active">Payments</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="section-title">
+      <h2>Payment Instructions</h2>
+      <p>All rent and deposit payments are made strictly through KCB Bank.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Official Bank Details</h3>
+        <div class="highlight-box" style="margin: 0.75rem 0;">
+          <p><strong>Bank:</strong> KCB Bank (JKUAT Branch or any branch / KCB Agents)</p>
+          <p style="margin-top: 0.4rem;"><strong>Account Number:</strong></p>
+          <div class="bank-account" id="kcbAcc">1173039856</div>
+          <button type="button" id="copyAccBtn" class="btn btn-small">Copy Account Number</button>
+        </div>
+
+        <h3 style="margin-top: 1.2rem;">How to Complete Payment</h3>
+        <ol style="padding-left: 1.2rem; margin-top: 0.5rem;">
+          <li>Deposit your rent/deposits into KCB Account <strong>1173039856</strong>.</li>
+          <li>Keep the original bank deposit slip or receipt.</li>
+          <li>Present the receipt to the <strong>caretaker</strong>.</li>
+          <li>Collect your official <strong>Wagi Apartments Residence Receipt</strong> as proof of payment.</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h3>Interactive Move-In Calculator</h3>
+        <p style="color: var(--muted); font-size: 0.92rem; margin-bottom: 1rem;">
+          Estimate your initial move-in cost (1st month rent + refundable deposits + water bill).
+        </p>
+
+        <div class="form-group">
+          <label for="roomType">Select Room Type</label>
+          <select id="roomType">
+            <option value="bedsitter">Bedsitter (KSh 6,000/mo)</option>
+            <option value="single">Single Room (KSh 3,000/mo)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="roommates">Students Sharing (Bedsitter min. 2 if sharing)</label>
+          <select id="roommates">
+            <option value="1">1 Student (Paying alone)</option>
+            <option value="2" selected>2 Students Sharing</option>
+            <option value="3">3 Students Sharing</option>
+          </select>
+        </div>
+
+        <div class="calc-result">
+          <p><span>First Month Rent:</span> <strong id="calcRent">KSh 6,000</strong></p>
+          <p><span>Rent Deposit (Refundable):</span> <strong id="calcDeposit">KSh 6,000</strong></p>
+          <p><span>Electricity Deposit (Refundable):</span> <strong>KSh 250</strong></p>
+          <p class="calc-total"><span>Total Room Move-In:</span> <span id="calcTotal">KSh 12,250</span></p>
+          <p style="margin-top: 0.5rem; color: var(--success);">
+            <span><strong>Cost Per Student:</strong></span>
+            <strong id="calcPerStudent">KSh 6,225</strong>
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Wagi Apartments – Juja. Strictly for Students.</p>
+      <p>Agent (Jonah): <a href="tel:0746705843">0746 705 843</a> | Landlady (Mama Jane Gitau): <a href="tel:0721767790">0721 767 790</a></p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
